@@ -1,0 +1,6 @@
+{
+  "name": "Libros al Aire",
+  "description": "Una sofisticada librería digital y lector interactivo para explorar, comprar y disfrutar de más de un millón de títulos en alta fidelidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

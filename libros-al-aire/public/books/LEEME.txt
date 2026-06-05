@@ -1,0 +1,22 @@
+Guía para añadir tus libros en PDF y EPUB:
+=========================================
+
+Para permitir que tus usuarios lean o descarguen sus libros legítimos en formato original dentro de la aplicación, sigue esta estructura simple en tu proyecto:
+
+1. Guarda tus archivos PDF en esta carpeta. Por ejemplo:
+   - public/books/cuestion-de-limites.pdf
+   - public/books/arregla-tu-desmadre.pdf
+   - public/books/burlar-al-diablo.pdf
+
+2. Asegúrate de configurar la propiedad "pdfUrl" en "src/data.ts" para asociarla con el ID del libro correspondiente. Por ejemplo:
+   ```ts
+   {
+     id: 'cuestion-de-limites',
+     title: 'Cuestión de límites',
+     ...
+     pdfUrl: '/books/cuestion-de-limites.pdf',
+     ...
+   }
+   ```
+
+3. Registra tus cambios o haz "git commit" y despliega tu aplicación en Vercel o Netlify. El lector detectará automáticamente la presencia del archivo y renderizará el visor nativo de PDF de forma segura y responsiva.
